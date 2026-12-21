@@ -18,4 +18,6 @@ EXPOSE 80
 # Start Nginx server
 CMD ["nginx", "-g", "daemon off;"]
 
+#build image
+docker build -t rajshopping:latest .
 
